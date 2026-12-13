@@ -1,7 +1,5 @@
 ﻿using Azure.Identity;
 using Azure.Storage.Blobs;
-using AzureStorageDemo;
-
 
 namespace AzureStorageDemo
 {
@@ -11,7 +9,6 @@ namespace AzureStorageDemo
         {
             const string storageAccountName = "starturlearning01";
             const string containerName = "csv-files";
-
             const string tenantId = "546b6ad4-a4aa-490f-a715-9a7096e600ce";
 
             // Authentication
